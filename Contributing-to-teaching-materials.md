@@ -1,5 +1,3 @@
-# Contributing 
-
 We're so glad you want to contribute! Here are a couple of tips for contributing successfully:
 
 1. Please make sure your revision history is as easy to read as possible
@@ -7,7 +5,7 @@ We're so glad you want to contribute! Here are a couple of tips for contributing
 3. Serve your file locally and check your work before submitting
 4. Submit your work with a summary of your changes and a screenshot if relevant
 
-[Code of Conduct](CODE_OF_CONDUCT.md)
+[Code of Conduct](../Code-of-Conduct)
 
 ## Repository Structure
 
